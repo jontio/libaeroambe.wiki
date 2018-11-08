@@ -13,7 +13,7 @@ For Windows install my first point of call is always [MSYS2]...
 
 MSYS2 comes with the package manager called [pacman] and allows you to install things from a centralized repository.
 
-Download the 64-bit MSYS2 installer. I found the MSYS2 download link rather slow I copied it over and put it in a Google drive if you think it might be faster...
+Download the 64-bit MSYS2 installer. I found the MSYS2 download link rather slow so I copied it over and put it in a Google drive if you think it might be faster...
 
 https://drive.google.com/file/d/1seRrUtbgllH3tnkxp7Ph6WWPfirO3uLB/view?usp=sharing
 
@@ -567,7 +567,7 @@ ambe3600x2400_const.h  ambe4800x3600.c        cmake_uninstall.cmake.in  COPYRIGH
 ambe3600x2450.c        ambe4800x3600_const.h  CMakeLists.txt            ecc.c      imbe7200x4400.c  mbelib.h               README.md
 ```
 
-I’m not very good to Cmake so we will use the Cmake gui to build this by typing...
+I’m not very good with Cmake so we will use the Cmake gui to build this by typing...
 
 ```
 cmake-gui.exe
@@ -700,7 +700,7 @@ Do the GUI part of the install.
  
 ![](assets/image029.png)
 
-Close than and now I am going to copy over the DLLs into the application directory. Again you might want to do this using Windows management but I’ll just use the command line...
+Close that and now I am going to copy over the DLLs into the application directory. Again you might want to do this using Windows management but I’ll just use the command line...
 
 ```
 cp *.dll /c/Program\ Files/JAERO/
@@ -720,7 +720,7 @@ And lo and behold this time when starting it doesn’t mention that it can’t f
  
 ![](assets/image031.png)
 
-So now I’ll go back to seeing if I can get my stupid laptop to work. I am almost at the point of deciding a hammer is the most appropriate tool for it. I wanted to create dual boot system but there are no Linux desktop environments that I like anymore (the last one I liked was KDE4 such as on the Mandriva 2010), there are so many bells and whistles now but not any usability. I really don’t want transparent windows that wobble and half a dozen taskbars where everything is a nondescript icon and there is no text. Yup everything’s fancy but usability and control has gone. The scrollbars are ridiculously thin, everything else is too small, sometimes affirmative is on the left sometimes it’s on the right and usually there’s no way to tell the operating system what side you would prefer. If you do end up designing a desktop think about usability and people who don’t have a gigantic screen, don’t have good vision, or have shaky hands. Anyway, grumble grumble grumble.
+So now I’ll go back to seeing if I can get my stupid laptop to work. I am almost at the point of deciding a hammer is the most appropriate tool for it. I wanted to create a dual boot system but there are no Linux desktop environments that I like anymore (the last one I liked was KDE4 such as on the Mandriva 2010), there are so many bells and whistles now but not any usability. I really don’t want transparent windows that wobble and half a dozen taskbars where everything is a nondescript icon and there is no text. Yup everything’s fancy but usability and control has gone. The scrollbars are ridiculously thin, everything else is too small, sometimes affirmative is on the left sometimes it’s on the right and usually there’s no way to tell the operating system what side you would prefer. If you do end up designing a desktop think about usability and people who don’t have a gigantic screen, don’t have good vision, or have shaky hands. Anyway, grumble grumble grumble.
 
 Jonti
 <br>*8/Nov/2018*
