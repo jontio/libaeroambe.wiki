@@ -83,7 +83,7 @@ Now you can select the virtual cable...
 
 ![](assets/linux_image001.png)
 
-...and say play audio JAERO from vlc...
+...and say play audio to JAERO from vlc...
 
 ![](assets/linux_image003.png)
 
@@ -91,5 +91,5 @@ And it all works like a charm...
 
 ![](assets/linux_image005.png)
 
-Jonti
+Jonti<br>
 *10/11/2018*
