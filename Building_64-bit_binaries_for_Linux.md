@@ -67,9 +67,8 @@ cd JAERO
 cd JAERO
 qmake
 make
+sudo make install
 ```
-
-There is no make install thing for JAERO yet so you have to do that by hand but I'll add a make install feature sometime soon.
 
 ## Virtual audio cable (VAC)
 
@@ -92,4 +91,4 @@ And it all works like a charm...
 ![](assets/linux_image005.png)
 
 Jonti<br>
-*10/11/2018*
+*11/11/2018*
